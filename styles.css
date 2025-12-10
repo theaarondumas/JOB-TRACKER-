@@ -1,0 +1,179 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #0e1117;
+  color: #f5f5f5;
+}
+
+header {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #222;
+  background: #111827;
+}
+
+h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.4rem;
+}
+
+header p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+main {
+  padding: 1rem;
+}
+
+.top-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .top-bar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.controls label {
+  font-size: 0.85rem;
+  color: #e5e7eb;
+}
+
+button {
+  padding: 0.5rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid #4b5563;
+  background: #1f2937;
+  color: #f9fafb;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #374151;
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.8rem;
+}
+
+.summary-item {
+  display: flex;
+  gap: 0.25rem;
+  align-items: baseline;
+  background: #111827;
+  border-radius: 999px;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid #1f2933;
+}
+
+.summary-item .label {
+  color: #9ca3af;
+}
+
+.summary-item .value {
+  font-weight: 600;
+  color: #e5e7eb;
+}
+
+.summary-item.next-follow {
+  border-color: #facc15;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid #1f2933;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+th,
+td {
+  padding: 0.5rem;
+  border-bottom: 1px solid #1f2933;
+  font-size: 0.85rem;
+  vertical-align: top;
+}
+
+th {
+  background: #111827;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+tbody tr:nth-child(even) {
+  background: #020617;
+}
+
+/* Row color-coding by status */
+tr.status-not-applied {
+  background-color: #020617;
+}
+
+tr.status-applied {
+  background-color: #083344;
+}
+
+tr.status-interview {
+  background-color: #1f2937;
+}
+
+tr.status-offer {
+  background-color: #14532d;
+}
+
+tr.status-rejected {
+  background-color: #450a0a;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.3rem 0.4rem;
+  border-radius: 4px;
+  border: 1px solid #374151;
+  background: #020617;
+  color: #f9fafb;
+  font-size: 0.8rem;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 40px;
+}
+
+footer {
+  padding: 0.75rem 1.5rem;
+  border-top: 1px solid #222;
+  font-size: 0.75rem;
+  color: #6b7280;
+  text-align: center;
+}
